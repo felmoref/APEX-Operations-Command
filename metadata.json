@@ -1,0 +1,6 @@
+{
+  "name": "Apex Operations Command",
+  "description": "Lightweight Operations Dashboard & Workflow Tracker for growing service businesses, centralizing deliverables, client approvals, staff queues, and operational bottlenecks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
